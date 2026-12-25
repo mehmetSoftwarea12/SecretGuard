@@ -86,7 +86,7 @@ The installer is written to `release/`.
 
 ## Contributing
 
-Bug reports and focused improvements are welcome. Please avoid including real credentials, personal data, or unredacted scan reports in issues and pull requests. Revoke and rotate any credential that may have been exposed.
+Bug reports and suggestions are welcome. No license is included yet, so please open an issue to discuss a change before submitting a pull request. Never include real credentials, personal data, or unredacted scan reports in issues; revoke and rotate any credential that may have been exposed.
 
 ## License
 

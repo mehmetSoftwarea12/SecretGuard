@@ -86,7 +86,7 @@ Kurulum paketi `release/` klasörüne yazılır.
 
 ## Katkıda bulunma
 
-Hata bildirimleri ve odaklı iyileştirmeler memnuniyetle karşılanır. Issue ve pull request'lere gerçek kimlik bilgileri, kişisel veriler veya sansürlenmemiş tarama raporları eklemeyin. Açığa çıkmış olabilecek kimlik bilgilerini iptal edip yenileyin.
+Hata bildirimleri ve öneriler memnuniyetle karşılanır. Henüz lisans eklenmediğinden pull request göndermeden önce değişikliği bir issue ile görüşün. Issue'lara gerçek kimlik bilgileri, kişisel veriler veya sansürlenmemiş tarama raporları eklemeyin; açığa çıkmış olabilecek kimlik bilgilerini iptal edip yenileyin.
 
 ## Lisans
 
